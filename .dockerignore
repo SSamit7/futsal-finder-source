@@ -1,0 +1,9 @@
+node_modules
+dist
+.expo
+.git
+server/data
+assets
+src
+*.zip
+*.log
